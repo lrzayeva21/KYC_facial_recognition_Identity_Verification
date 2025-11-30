@@ -1,0 +1,11 @@
+*.vscode
+*__pycache__
+*.egg-info/
+*.DS_Store
+*build/
+*dist/
+*env/
+*template_images/
+*icons/
+*test.py
+test_portal_face_matching.py
